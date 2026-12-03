@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Student Registration</h1>
+      <p>Fill in the details below and press Register to see your confirmation.</p>
+    </header>
+
+    <form id="regForm" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Shreeharsha K">
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="usn">USN</label>
+          <input type="text" id="usn" name="usn" placeholder="e.g. 4VP24CS094">
+          <span class="err"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <input type="tel" id="phone" name="phone" maxlength="10" placeholder="10-digit number">
+          <span class="err"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob" name="dob">
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="course">Course</label>
+          <select id="course" name="course">
+            <option value="">Select a course</option>
+            <option>B.E. Computer Science</option>
+            <option>B.E. Information Science</option>
+            <option>B.E. Electronics &amp; Communication</option>
+            <option>B.E. Mechanical</option>
+            <option>B.E. Civil</option>
+          </select>
+          <span class="err"></span>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Gender</span>
+        <div class="choices">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+        <span class="err"></span>
+      </div>
+
+      <div class="field">
+        <span class="label">Interests</span>
+        <div class="choices">
+          <label><input type="checkbox" name="interests[]" value="Web Development"> Web Development</label>
+          <label><input type="checkbox" name="interests[]" value="AI / ML"> AI / ML</label>
+          <label><input type="checkbox" name="interests[]" value="Cyber Security"> Cyber Security</label>
+          <label><input type="checkbox" name="interests[]" value="Cloud"> Cloud</label>
+        </div>
+        <span class="err"></span>
+      </div>
+
+      <div class="field">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="House no., street, city, PIN"></textarea>
+        <span class="err"></span>
+      </div>
+
+      <div class="actions">
+        <button type="submit" id="submitBtn">Register</button>
+        <button type="reset" id="resetBtn" class="ghost">Clear</button>
+      </div>
+    </form>
+
+    <section id="result" hidden aria-live="polite"></section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
